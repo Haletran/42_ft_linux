@@ -22,9 +22,6 @@ Vagrant.configure("2") do |config|
     controller.vm.provision "shell", inline: <<-SHELL
             apt-get update
             apt-get install -y bison gcc make patch perl python3 texinfo parted gawk g++
-            bash /vagrant/scripts/check_requirements.sh
-            bash /vagrant/scripts/create_lfs.sh
-            su - lfs
     SHELL
 end
 end
